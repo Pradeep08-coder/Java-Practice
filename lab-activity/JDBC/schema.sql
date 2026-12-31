@@ -1,0 +1,1 @@
+CREATE DATABASE IF NOT EXISTS employee_db;USE employee_db;CREATE TABLE IF NOT EXISTS employee(emp_id INT PRIMARY KEY,emp_name VARCHAR(100),designation VARCHAR(100),salary DECIMAL(10,2),department VARCHAR(100));

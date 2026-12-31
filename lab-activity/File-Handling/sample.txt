@@ -1,0 +1,2 @@
+Java file handling counts characters and words.
+A second line has vowels.
